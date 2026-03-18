@@ -38,3 +38,5 @@ CONTACT AND NEGOTIATION
 
 To formalize your Tier selection or negotiate a Genesis waiver, contact:
 Diamajax@gmail.com
+
+"Mandatory Attribution: Every derivative work, architectural integration, or AI model weight-tuning derived from this Software must explicitly cite 'Kilian Diama' as the Original Architect in its primary documentation and metadata to maintain the integrity of the Genesis Clause."
